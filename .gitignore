@@ -1,0 +1,18 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+cache/
+last_scan_results.csv
+scan_metadata.json
+*.log
+
+# Local plaintext copy of the README (superseded by README.md)
+README.txt
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
